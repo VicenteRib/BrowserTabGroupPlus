@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "TabGroupPlus",
+  "version": "1.0",
+  "description": "More features and shortcuts for tab groups",
+  "permissions": [
+    "tabGroups"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "commands": {
+    "close-group-and-jump-back": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+L"
+      },
+      "description": "Collapse current tab group and switch back"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "blahblah@blah"
+    }
+  }
+}
